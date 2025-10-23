@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title style="font-family: 'Arial Black', Arial, sans-serif;">MINE CLOTHES & EVERYTHING</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo.jpg">
+</head>
+<body>  
+  <header>
+    <nav>
+  <h1 class="logo" style="color: rgb(255, 255, 255);">MINE CLOTHES & EVERYTHING</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+       <li><a href="#products">Product</a></li>
+      <li><a href="#services">Service</a></li>
+        <li><a href="#why">Why Choose Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="Home hero" style="background-image: linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.35)), url('bgimg.jpg');">
+    <h1> Welcome to Mine Clothes &amp; Everything! Your style, your choice.</h1>
+   
+    <a href="#products" class="btn">ORDER NOW</a>
+    <noscript>
+      <p style="color: #fff; opacity: 0.9; margin-top: 12px;">If images don't load, make sure <code>hero.jpg</code> exists next to <code>index.html</code>.</p>
+    </noscript>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>Welcome to <strong>Mine clothes & everything  </strong> 
+    is a clothing and lifestyle brand that offers stylish, high-quality, and affordable apparel for everyone. Our products are thoughtfully designed to bring comfort, confidence, and creativity to your everyday look. We believe that fashion is a form of self-expression, and our mission is to help you feel your best in every outfit.
+Our goal is to spread confidence and joy through clothing that celebrates individuality, comfort, and timeless style — because when you look good, you feel good.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="card">
+        <div class="card">Clothes</div>
+        <div class="card">Bag</div>
+        <div class="card">Short</div>
+        <div class="card">make up</div>
+        
+      </div>
+  </section>
+
+  <section id="products" class="section">
+    <h2>Our Products</h2>
+    <p>Our products include trendy and timeless clothing, bags, and accessories designed for comfort, style, and confidence. From everyday wear to statement pieces, each item is crafted with quality materials and attention to detail—perfect for expressing your unique personality.</p>
+
+      <div class="product-card" id="bag-card">
+        <img src="BAGS.jpg" alt="">
+        <h3>BAGS</h3>       
+      </div>
+
+      <div class="product-card" id="clothes-card">
+        <img src="shirt.jpg" alt="">
+        <h3>Clothes</h3>
+      </div>
+
+      <div class="product-card" id="short-card">
+        <img src="short12.jpg" alt="">
+        <h3>SHORT</h3>
+      </div>
+
+      <div class="product-card" id="makeup-card">
+        <img src="make up.jpg" alt="">
+        <h3>MAKE UP</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" class="section">
+    <h2>Why Choose Us</h2>
+    <div class="why-container">
+      <div class="why-box">
+        <h3>My item its so stronger</h3>
+        <p>And solid item unique& goods.</p>
+      </div>
+      <div class="why-box">
+        <h3>Stylish and worth every peso</h3>
+        <p>Complete Style Experience
+From trendy clothes to stunning makeup and chic bags — weve got everything you need to look and feel your best.
+</p>
+      </div>
+      <div class="why-box">
+        <h3>Shine Your Way</h3>
+        <p>Bags, clothes, and makeup that bring out your glow.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍Payatas B Quezon City</p>
+    <p></p>
+    <p> Follow us on Facebook: <a href="https://www.facebook.com/profile.php?id=100064067084062" target="_blank">RJ'S VOUTIEN</a></p>
+     <p></p>
+     <p> Follow us on Tiktok: <a  href="https://www.tiktok.com/@rose_allego04?is_from_webapp=1&sender_device=pc" target="_blank>Rosalinda">Rosalinda</a></p>
+    <p>follow us on Instragram:<a href="https://www.instagram.com/dang_rose04/" target="_blank">dang_rose04</a></p>
+    
+    </section>
+
+
+<div id="bag-modal" class="modal hidden">j
+  <div class="modal-content">
+    <span class="close" id="close-bag-modal">&times;</span>
+    <img src="BAGS.jpg" alt="Bag" style="width: 100%; max-width: 300px; border-radius: 10px;">
+    <h2>BAGS</h2>
+    <p>Stylish, durable, and perfect for every occasion. Discover our collection of bags designed for comfort and fashion!</p>
+  </div>
+</div>
+
+<div id="clothes-modal" class="modal hidden">
+  <div class="modal-content">
+    <span class="close" id="close-clothes-modal">&times;</span>
+    <img src="shirt.jpg" alt="Clothes" style="width: 100%; max-width: 300px; border-radius: 10px;">
+    <h2>Clothes</h2>
+    <p>Trendy and timeless clothing designed for comfort, style, and confidence. Find your perfect outfit today!</p>
+  </div>
+</div>
+
+<div id="short-modal" class="modal hidden">
+  <div class="modal-content">
+    <span class="close" id="close-short-modal">&times;</span>
+    <img src="short12.jpg" alt="Short" style="width: 100%; max-width: 300px; border-radius: 10px;">
+    <h2>SHORT</h2>
+    <p>Comfortable and stylish shorts for every occasion. Enjoy freedom of movement and great looks!</p>
+  </div>
+</div>
+
+<div id="makeup-modal" class="modal hidden">
+  <div class="modal-content">
+    <span class="close" id="close-makeup-modal">&times;</span>
+    <img src="make up.jpg" alt="Make Up" style="width: 100%; max-width: 300px; border-radius: 10px;">
+    <h2>MAKE UP</h2>
+    <p>Stunning makeup products to help you shine and express your unique beauty. Explore our collection!</p>
+  </div>
+</div>
+
+  <footer>
+    <p>👜 Thank you for shopping with Mine Clothes and Everything — your style, your choice!
+© 2025 Mine Clothes and Everything.
+</p>
+  </footer>
+
+  <script src="javascript.js"></script>
+</body>
+</html>
